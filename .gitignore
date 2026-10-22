@@ -1,0 +1,12 @@
+# Personal health data: never commit
+data/*
+!data/findings_public.html
+report.html
+*.clover
+*.fit
+*.log
+
+# Environment
+.venv/
+__pycache__/
+.DS_Store
